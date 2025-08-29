@@ -1,4 +1,4 @@
-# Granada-II-MD-Plus
+# Mad-Stalker-MD-Plus
 Contains the source code for the patch used to make Mad Stalker: Full Metal Forth compatible with MD+
  
 #### Thanks to:

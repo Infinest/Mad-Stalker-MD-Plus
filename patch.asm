@@ -124,7 +124,7 @@ CDDA_TRACKS set 17
 
 ; Detours: -----------------------------------------------------------------------------------
 
-	org $001FBD90
+	org $00200000
 
 	if FIX_INTRO
 DETOUR_CLEAR_SPRITES									; Clear buggy sprites during last intro scene
